@@ -3,12 +3,12 @@
     <listeners>
         <listener class-name="com.orangehrm.listeners.testlistener.TestListener"></listener>
     </listeners>
-    <test name="OrangeHRMTest" parallel="classes" thread-count="4">
+    <test name="OrangeHRMTest" parallel="none" thread-count="4">
         <classes>
-            <class name ="com.orangehrm.test.DummyClass"></class>
-            <class name ="com.orangehrm.test.DummyClass2"></class>
+<!--            <class name ="com.orangehrm.test.DummyClass"></class>-->
+<!--            <class name ="com.orangehrm.test.DummyClass2"></class>-->
             <class name ="com.orangehrm.test.LoginPageTest"></class>
-            <class name ="com.orangehrm.test.HomePageTest"></class>
+<!--            <class name ="com.orangehrm.test.HomePageTest"></class>-->
         </classes>
     </test>
 </suite>

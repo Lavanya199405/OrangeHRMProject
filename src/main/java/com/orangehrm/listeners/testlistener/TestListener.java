@@ -34,6 +34,12 @@ public class TestListener implements ITestListener {
     @Override
     public void onTestFailure(ITestResult result) {
 
+        // If the test failed in @DataProvider or @BeforeMethod, onTestStart never ran
+        if (ExtentManager.getTest() == null) {
+            String testName = result.getMethod().getMethodName();
+            ExtentManager.startTest(testName);
+        }
+
         String testFailureMessage = result.getThrowable().getMessage();
         ExtentManager.logStep(testFailureMessage);
         ExtentManager.logFailure(BaseClass.getdriver(),"Test failed", "test end"+getTestName(result)+"test passed");
