@@ -37,3 +37,11 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Ignore specific file types
+*.log
+*.tmp
+*.html
+
+# Ignore dependency folders
+screenshots/

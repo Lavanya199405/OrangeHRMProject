@@ -24,6 +24,11 @@ public class DataProviders {
         return getSheetData("InvalidLoginData");
     }
 
+    @DataProvider
+    public static Object[][] DBverifyData() throws FileNotFoundException {
+        return getSheetData("DBvalidation");
+    }
+
 
     public static final String FILE_PATH = System.getProperty("user.dir")+"/src/test/resources/testdata/Testdata.xlsx";
     private static Object[][] getSheetData(String sheetName) throws FileNotFoundException {
